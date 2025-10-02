@@ -6,5 +6,10 @@ class Program
     {
         Loop loop = new Loop();
         loop.show();
+
+        StudentManager studentManagement = new StudentManager();
+        studentManagement.Run();
+
+            
     }
 }
