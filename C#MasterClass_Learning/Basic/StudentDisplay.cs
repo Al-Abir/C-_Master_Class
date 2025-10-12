@@ -7,7 +7,7 @@ namespace C_MasterClass_Learning.Basic
         public static void ShowStudentInfo(Student student)
         {
             double avg = StudentCalculation.CalculateAverage(student);
-
+            
             Console.WriteLine($"\n--- Student Info ---");
             Console.WriteLine($"ID: {student.Id}");
             Console.WriteLine($"Name: {student.Name}");
