@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace C_MasterClass_Learning.Fundamental
 {
-    public static class Fundamental
+    public  class Fundamental
     {
         // Constant
         const double PI = 3.1416;
